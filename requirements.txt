@@ -1,0 +1,3 @@
+anthropic[bedrock]
+requests
+python-dotenv
